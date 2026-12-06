@@ -31,7 +31,7 @@
    - (For Loop, while Loop, Do while)
      - [For loop](https://github.com/ErAnirudha/Java-Programs/blob/main/ForLoopEx1.java)
      - [For-each Loop](https://github.com/ErAnirudha/Java-Programs/blob/main/ForEachLoop.java)
-     - [while loop]
+     - [while loop](https://github.com/ErAnirudha/Java-Programs/blob/main/WhileLoop.java)
      - [Do while loop]
    - (Loop with Break / continue)
 
