@@ -32,7 +32,7 @@
      - [For loop](https://github.com/ErAnirudha/Java-Programs/blob/main/ForLoopEx1.java)
      - [For-each Loop](https://github.com/ErAnirudha/Java-Programs/blob/main/ForEachLoop.java)
      - [while loop](https://github.com/ErAnirudha/Java-Programs/blob/main/WhileLoop.java)
-     - [Do while loop]
+     - [Do while loop](https://github.com/ErAnirudha/Java-Programs/blob/main/DoWhile.java)
    - (Loop with Break / continue)
 
 **5.Strings**
