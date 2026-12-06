@@ -25,7 +25,7 @@
    - [Nested if]
    - [Nested if-else]
    - [else if ladder]
-   - [Switch statement]
+   - [Switch statement](https://github.com/ErAnirudha/Java-Programs/blob/main/Switchstatements.java)
    
 **4.Loops**
    - (For Loop, while Loop, Do while)
